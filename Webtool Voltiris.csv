@@ -1,0 +1,167 @@
+﻿region_type,region,irr_pct,lcoe_chf_per_kwh,breakeven_capex_chf_per_kwp,capex_gap_pct,grid_diff_chf_per_kwh,competitiveness_tag,self_consumption_pct,system_production_kwh,grid_price_chf_per_kwh,resell_price_chf_per_kwh,approx_daily_tilted_irradiation_kwh_m
+country,Norway,-0.14,0.26,127.87,-0.92,-0.18,Not competitive (low sunlight),0.22,265532,0.083,0.050,2.9
+country,Sweden,0.00,0.25,-104.55,-1.07,-0.17,Not competitive (low sunlight),0.22,279267,0.076,0.030,3.1
+country,Finland,-0.09,0.24,349.70,-0.78,-0.15,Not competitive (low sunlight),0.22,282013,0.096,0.058,3.1
+country,Russia,-0.17,0.24,70.98,-0.96,-0.14,Not competitive (low sunlight),0.22,293001,0.091,0.036,3.2
+country,Denmark,0.03,0.23,2243.33,0.40,0.01,"Competitive, lots of sunlight",0.22,302157,0.238,0.143,3.3
+country,Estonia,-0.06,0.22,621.17,-0.61,-0.08,Not competitive (low energy prices),0.22,311314,0.139,0.056,3.4
+country,Latvia,-0.04,0.22,840.52,-0.47,-0.09,Not competitive (low energy prices),0.22,311314,0.132,0.073,3.4
+country,Lithuania,-0.03,0.22,1072.00,-0.33,-0.07,Not competitive (low energy prices),0.22,311314,0.151,0.083,3.4
+country,Belarus,-0.08,0.22,447.40,-0.72,-0.13,Not competitive (low energy prices),0.22,317723,0.083,0.058,3.5
+country,Ireland,0.01,0.26,1877.05,0.17,-0.05,Not competitive (low sunlight),0.22,260954,0.218,0.153,2.9
+country,UK,0.10,0.25,4288.24,1.68,0.14,"Competitive, high energy prices",0.22,279267,0.387,0.271,3.1
+country,Netherlands,0.01,0.22,1885.12,0.18,-0.04,Not competitive (low energy prices),0.22,315892,0.181,0.126,3.5
+country,Germany,0.05,0.21,2868.81,0.79,0.03,"Competitive, lots of sunlight",0.22,329626,0.237,0.166,3.6
+country,Czechia,-0.02,0.21,1261.89,-0.21,-0.02,Not competitive (low energy prices),0.22,325048,0.194,0.077,3.6
+country,Austria,0.01,0.20,1744.89,0.09,0.02,"Competitive, lots of sunlight",0.22,352517,0.220,0.088,3.9
+country,Poland,0.05,0.21,2915.23,0.82,0.06,"Competitive, lots of sunlight",0.22,329626,0.266,0.160,3.6
+country,Ukraine,-0.02,0.19,1282.84,-0.20,-0.05,Not competitive (low energy prices),0.22,366251,0.134,0.081,4.0
+country,Belgium,0.03,0.22,2388.22,0.49,0.00,Not competitive (low energy prices),0.22,320470,0.211,0.148,3.5
+country,Luxembourg,-0.35,0.21,0.34,-1.00,-0.14,Not competitive (low energy prices),0.22,321385,0.076,0.030,3.5
+country,Slovakia,0.02,0.19,2087.06,0.30,0.05,"Competitive, lots of sunlight",0.22,366251,0.241,0.096,4.0
+country,Hungary,0.04,0.18,2498.16,0.56,0.00,"Competitive, lots of sunlight",0.22,384564,0.182,0.128,4.2
+country,Romania,0.04,0.18,2448.98,0.53,0.02,"Competitive, lots of sunlight",0.22,391889,0.196,0.118,4.3
+country,Portugal,0.03,0.14,2205.15,0.38,0.01,"Competitive, lots of sunlight",0.22,494439,0.152,0.084,5.4
+country,Spain,0.00,0.13,1636.80,0.02,-0.02,Not competitive (low energy prices),0.22,512752,0.119,0.065,5.6
+country,France,0.00,0.18,1695.33,0.06,-0.03,Not competitive (low energy prices),0.22,393720,0.150,0.090,4.3
+country,Switzerland,-0.10,0.18,338.54,-0.79,-0.11,Not competitive (low energy prices),0.22,384564,0.070,0.042,4.2
+country,Italy,0.12,0.17,5170.91,2.23,0.18,"Competitive, lots of sunlight",0.22,412033,0.343,0.206,4.5
+country,Slovenia,-0.01,0.19,1340.63,-0.16,-0.01,Not competitive (low energy prices),0.22,361673,0.181,0.072,4.0
+country,Croatia,-0.04,0.16,921.54,-0.42,-0.04,Not competitive (low energy prices),0.22,421189,0.125,0.050,4.6
+country,Serbia,0.00,0.18,1516.04,-0.05,-0.05,Not competitive (low energy prices),0.22,384564,0.128,0.090,4.2
+country,Bulgaria,-0.04,0.17,897.85,-0.44,-0.04,Not competitive (low energy prices),0.22,407454,0.127,0.051,4.5
+country,Montenegro,-0.03,0.16,1102.03,-0.31,-0.06,Not competitive (low energy prices),0.22,430345,0.105,0.063,4.7
+country,Albania,0.00,0.16,1512.45,-0.05,-0.03,Not competitive (low energy prices),0.22,444080,0.123,0.074,4.9
+country,Macedonia,-0.14,0.17,141.92,-0.91,-0.10,Not competitive (low energy prices),0.22,416611,0.069,0.028,4.6
+country,Greece,0.10,0.14,4240.22,1.65,0.11,"Competitive, lots of sunlight",0.22,476127,0.250,0.150,5.2
+country,Turkey,-0.06,0.14,643.53,-0.60,-0.05,Not competitive (low energy prices),0.22,503595,0.087,0.035,5.5
+country,Canada,-0.11,0.18,276.33,-0.83,-0.09,Not competitive (low energy prices),0.22,393720,0.083,0.033,4.3
+country,USA,-0.03,0.14,1007.08,-0.37,-0.03,Not competitive (low energy prices),0.22,476127,0.116,0.046,5.2
+country,Mexico,0.06,0.13,3208.84,1.01,0.05,"Competitive, lots of sunlight",0.22,549377,0.173,0.104,6.0
+country,Guatemala,0.04,0.13,2693.15,0.68,0.03,"Competitive, lots of sunlight",0.22,531064,0.156,0.093,5.8
+country,El Salvador,0.08,0.13,3641.72,1.28,0.07,"Competitive, lots of sunlight",0.22,540221,0.194,0.117,5.9
+country,Honduras,0.04,0.14,2559.49,0.60,0.07,"Competitive, lots of sunlight",0.22,494439,0.207,0.083,5.4
+country,Nicaragua,0.04,0.14,2641.70,0.65,0.03,"Competitive, lots of sunlight",0.22,476127,0.171,0.103,5.2
+country,Costa Rica,0.05,0.16,2888.88,0.81,0.04,"Competitive, lots of sunlight",0.22,439501,0.198,0.119,4.8
+country,Panama,0.02,0.16,2089.63,0.31,0.00,Not competitive (low energy prices),0.22,430345,0.159,0.095,4.7
+country,Colombia,0.04,0.15,2527.52,0.58,0.02,"Competitive, lots of sunlight",0.22,466970,0.168,0.101,5.1
+country,Ecuador,-0.07,0.17,511.19,-0.68,-0.09,Not competitive (low energy prices),0.22,402876,0.077,0.046,4.4
+country,Peru,0.04,0.13,2600.77,0.63,0.01,"Competitive, lots of sunlight",0.22,512752,0.141,0.099,5.6
+country,Brazil,0.00,0.14,1657.04,0.04,-0.03,Not competitive (low energy prices),0.22,503595,0.104,0.073,5.5
+country,Chile,0.00,0.16,1638.55,0.02,-0.03,Not competitive (low energy prices),0.22,421189,0.137,0.082,4.6
+country,Argentina,-0.03,0.13,1005.86,-0.37,-0.05,Not competitive (low energy prices),0.22,521908,0.082,0.049,5.7
+country,Paraguay,0.00,0.14,-233.28,-1.15,-0.11,Not competitive (low energy prices),0.22,485283,0.036,0.014,5.3
+country,Uruguay,-0.02,0.14,1300.41,-0.19,-0.04,Not competitive (low energy prices),0.22,494439,0.100,0.060,5.4
+country,South Africa,-0.02,0.12,1132.39,-0.29,-0.04,Not competitive (low energy prices),0.22,586002,0.083,0.045,6.4
+country,Mozambique,-0.11,0.14,279.00,-0.83,-0.07,Not competitive (low energy prices),0.22,508174,0.065,0.026,5.6
+country,Madagascar,0.00,0.12,1675.63,0.05,0.01,"Competitive, lots of sunlight",0.22,558533,0.135,0.054,6.1
+country,Botswana,-0.01,0.12,1368.16,-0.14,-0.03,Not competitive (low energy prices),0.22,586002,0.087,0.052,6.4
+country,Angola,0.00,0.13,-596.42,-1.37,-0.12,Not competitive (low energy prices),0.22,540221,0.009,0.005,5.9
+country,Zambia,0.00,0.12,-5.82,-1.00,-0.09,Not competitive (low energy prices),0.22,563111,0.030,0.021,6.2
+country,Tanzania,-0.04,0.12,969.79,-0.39,-0.05,Not competitive (low energy prices),0.22,567689,0.074,0.044,6.2
+country,Kenya,0.04,0.13,2474.83,0.55,0.02,"Competitive, lots of sunlight",0.22,549377,0.141,0.085,6.0
+country,Uganda,-0.03,0.12,1037.83,-0.35,-0.02,Not competitive (low energy prices),0.22,553955,0.101,0.041,6.1
+country,Ethiopia,0.00,0.12,-620.65,-1.39,-0.11,Not competitive (low energy prices),0.22,563111,0.010,0.004,6.2
+country,Egypt,-0.19,0.11,40.66,-0.97,-0.08,Not competitive (low energy prices),0.22,613471,0.032,0.019,6.7
+country,Tunisia,0.00,0.12,1630.08,0.02,-0.02,Not competitive (low energy prices),0.22,581424,0.099,0.059,6.4
+country,Algeria,0.00,0.12,-226.96,-1.14,-0.09,Not competitive (low energy prices),0.22,599736,0.029,0.012,6.6
+country,Morocco,0.00,0.12,1626.32,0.02,-0.02,Not competitive (low energy prices),0.22,595158,0.096,0.058,6.5
+country,Mali,0.01,0.12,1890.09,0.18,0.02,"Competitive, lots of sunlight",0.22,599736,0.137,0.055,6.6
+country,Sierra Leone,0.07,0.14,3521.84,1.20,0.13,"Competitive, lots of sunlight",0.22,476127,0.277,0.111,5.2
+country,Ivory Coast,0.03,0.14,2397.15,0.50,0.06,"Competitive, lots of sunlight",0.22,476127,0.205,0.082,5.2
+country,Burkina Faso,0.04,0.13,2555.11,0.60,0.06,"Competitive, lots of sunlight",0.22,540221,0.190,0.076,5.9
+country,Ghana,0.01,0.14,1893.26,0.18,-0.01,Not competitive (low energy prices),0.22,494439,0.129,0.077,5.4
+country,Togo,0.01,0.14,1752.91,0.10,0.02,"Competitive, lots of sunlight",0.22,503595,0.155,0.062,5.5
+country,Syria,-0.20,0.12,26.75,-0.98,-0.08,Not competitive (low energy prices),0.22,576846,0.044,0.017,6.3
+country,Israel,-0.01,0.12,1366.67,-0.15,-0.04,Not competitive (low energy prices),0.22,586002,0.079,0.055,6.4
+country,Jordan,0.04,0.11,2551.78,0.59,0.02,"Competitive, lots of sunlight",0.22,613471,0.137,0.075,6.7
+country,Saudi Arabia,-0.10,0.11,323.47,-0.80,-0.06,Not competitive (low energy prices),0.22,613471,0.056,0.022,6.7
+country,Oman,0.01,0.11,1721.07,0.08,0.01,"Competitive, lots of sunlight",0.22,608893,0.126,0.051,6.7
+country,UAE,-0.04,0.11,964.31,-0.40,-0.03,Not competitive (low energy prices),0.22,604315,0.089,0.036,6.6
+country,Qatar,0.00,0.12,-226.96,-1.14,-0.09,Not competitive (low energy prices),0.22,599736,0.029,0.012,6.6
+country,Kuwait,-0.08,0.12,495.29,-0.69,-0.05,Not competitive (low energy prices),0.22,595158,0.066,0.027,6.5
+country,Iraq,0.00,0.12,-84.55,-1.05,-0.08,Not competitive (low energy prices),0.22,586002,0.037,0.015,6.4
+country,Pakistan,0.03,0.12,2315.79,0.45,0.01,"Competitive, lots of sunlight",0.22,590580,0.125,0.075,6.5
+country,India,-0.01,0.14,1376.16,-0.14,-0.03,Not competitive (low energy prices),0.22,508174,0.101,0.061,5.6
+country,Armenia,-0.03,0.14,1045.38,-0.35,-0.05,Not competitive (low energy prices),0.22,485283,0.090,0.054,5.3
+country,Azerbaijan,0.00,0.16,-41.78,-1.03,-0.10,Not competitive (low energy prices),0.22,439501,0.053,0.021,4.8
+country,Georgia,-0.02,0.17,1268.00,-0.21,-0.09,Not competitive (low energy prices),0.22,412033,0.082,0.082,4.5
+country,Kazakhstan,-0.12,0.16,223.85,-0.86,-0.10,Not competitive (low energy prices),0.22,439501,0.055,0.033,4.8
+country,Uzbekistan,-0.13,0.14,148.99,-0.91,-0.08,Not competitive (low energy prices),0.22,503595,0.058,0.023,5.5
+country,Nepal,-0.07,0.13,509.49,-0.68,-0.08,Not competitive (low energy prices),0.22,512752,0.054,0.038,5.6
+country,China,-0.03,0.14,1012.77,-0.37,-0.06,Not competitive (low energy prices),0.22,485283,0.079,0.056,5.3
+country,Kyrgyzstan,0.00,0.15,-311.78,-1.19,-0.12,Not competitive (low energy prices),0.22,448658,0.033,0.013,4.9
+country,Bangladesh,-0.05,0.15,767.78,-0.52,-0.07,Not competitive (low energy prices),0.22,448658,0.083,0.050,4.9
+country,Myanmar,-0.03,0.14,1019.72,-0.36,-0.03,Not competitive (low energy prices),0.22,476127,0.117,0.047,5.2
+country,Thailand,0.00,0.14,1678.68,0.05,-0.03,Not competitive (low energy prices),0.22,485283,0.109,0.076,5.3
+country,Malaysia,-0.02,0.16,1175.56,-0.27,-0.05,Not competitive (low energy prices),0.22,430345,0.109,0.065,4.7
+country,Indonesia,-0.08,0.15,428.17,-0.73,-0.09,Not competitive (low energy prices),0.22,466970,0.056,0.039,5.1
+country,Philippines,0.00,0.15,1696.83,0.06,-0.04,Not competitive (low energy prices),0.22,448658,0.118,0.083,4.9
+country,Taiwan,0.05,0.17,2732.00,0.71,0.02,"Competitive, lots of sunlight",0.22,402876,0.186,0.130,4.4
+country,South Korea,-0.07,0.16,563.82,-0.65,-0.06,Not competitive (low energy prices),0.22,421189,0.099,0.040,4.6
+country,Japan,0.03,0.18,2216.51,0.39,-0.01,Not competitive (low energy prices),0.22,393720,0.163,0.114,4.3
+country,Australia,0.05,0.13,2907.00,0.82,0.08,"Competitive, lots of sunlight",0.22,531064,0.213,0.085,5.8
+state,AL,-0.01,0.15,1487.11,-0.07,-0.02,Not competitive (low energy prices),0.22,466970,0.131,0.065,5.1
+state,AK,0.01,0.20,1829.66,0.14,0.00,"Competitive, lots of sunlight",0.22,338782,0.207,0.103,3.7
+state,AZ,0.01,0.12,1864.24,0.17,0.00,"Competitive, lots of sunlight",0.22,586002,0.121,0.061,6.4
+state,AR,-0.04,0.15,862.49,-0.46,-0.05,Not competitive (low energy prices),0.22,466970,0.095,0.047,5.1
+state,CA,0.11,0.12,4848.45,2.03,0.15,"Competitive, lots of sunlight",0.22,558533,0.269,0.135,6.1
+state,CO,0.00,0.13,1580.38,-0.01,-0.01,Not competitive (low energy prices),0.22,531064,0.119,0.060,5.8
+state,CT,0.04,0.16,2531.66,0.58,0.05,"Competitive, lots of sunlight",0.22,430345,0.206,0.103,4.7
+state,DE,-0.03,0.15,1097.35,-0.31,-0.04,Not competitive (low energy prices),0.22,448658,0.113,0.056,4.9
+state,FL,-0.02,0.14,1137.47,-0.29,-0.03,Not competitive (low energy prices),0.22,503595,0.103,0.051,5.5
+state,GA,-0.01,0.14,1321.02,-0.17,-0.03,Not competitive (low energy prices),0.22,494439,0.114,0.057,5.4
+state,HI,0.14,0.12,5920.90,2.70,0.19,"Competitive, lots of sunlight",0.22,567689,0.315,0.158,6.2
+state,ID,-0.05,0.14,801.62,-0.50,-0.05,Not competitive (low energy prices),0.22,494439,0.086,0.043,5.4
+state,IL,-0.02,0.16,1227.87,-0.23,-0.03,Not competitive (low energy prices),0.22,439501,0.123,0.061,4.8
+state,IN,-0.02,0.16,1251.03,-0.22,-0.03,Not competitive (low energy prices),0.22,430345,0.127,0.063,4.7
+state,IA,-0.02,0.16,1168.49,-0.27,-0.04,Not competitive (low energy prices),0.22,439501,0.119,0.060,4.8
+state,KS,-0.02,0.14,1181.69,-0.26,-0.03,Not competitive (low energy prices),0.22,503595,0.105,0.052,5.5
+state,KY,-0.04,0.16,947.29,-0.41,-0.05,Not competitive (low energy prices),0.22,439501,0.106,0.053,4.8
+state,LA,-0.03,0.14,1060.74,-0.34,-0.04,Not competitive (low energy prices),0.22,476127,0.104,0.052,5.2
+state,ME,0.02,0.18,2002.08,0.25,0.01,"Competitive, lots of sunlight",0.22,393720,0.190,0.095,4.3
+state,MD,-0.01,0.16,1447.58,-0.10,-0.02,Not competitive (low energy prices),0.22,439501,0.136,0.068,4.8
+state,MA,0.04,0.16,2519.10,0.57,0.05,"Competitive, lots of sunlight",0.22,421189,0.210,0.105,4.6
+state,MI,-0.02,0.18,1188.19,-0.26,-0.04,Not competitive (low energy prices),0.22,393720,0.135,0.067,4.3
+state,MN,-0.03,0.16,1128.93,-0.29,-0.04,Not competitive (low energy prices),0.22,430345,0.119,0.060,4.7
+state,MS,-0.02,0.14,1226.38,-0.23,-0.03,Not competitive (low energy prices),0.22,476127,0.113,0.057,5.2
+state,MO,-0.03,0.15,1107.02,-0.31,-0.04,Not competitive (low energy prices),0.22,462392,0.110,0.055,5.1
+state,MT,-0.03,0.16,1103.17,-0.31,-0.04,Not competitive (low energy prices),0.22,439501,0.115,0.058,4.8
+state,NE,-0.05,0.14,783.44,-0.51,-0.06,Not competitive (low energy prices),0.22,485283,0.087,0.043,5.3
+state,NV,-0.03,0.12,1065.75,-0.33,-0.03,Not competitive (low energy prices),0.22,567689,0.088,0.044,6.2
+state,NH,0.01,0.18,1819.89,0.14,0.00,"Competitive, lots of sunlight",0.22,393720,0.177,0.089,4.3
+state,NJ,0.01,0.16,1871.72,0.17,0.01,"Competitive, lots of sunlight",0.22,430345,0.165,0.083,4.7
+state,NM,0.00,0.12,1652.44,0.03,-0.01,Not competitive (low energy prices),0.22,586002,0.112,0.056,6.4
+state,NY,0.03,0.18,2195.41,0.37,0.03,"Competitive, lots of sunlight",0.22,384564,0.208,0.104,4.2
+state,NC,-0.05,0.15,731.57,-0.54,-0.06,Not competitive (low energy prices),0.22,466970,0.087,0.044,5.1
+state,ND,-0.09,0.16,370.00,-0.77,-0.09,Not competitive (low energy prices),0.22,444080,0.070,0.035,4.9
+state,OH,-0.05,0.17,786.86,-0.51,-0.07,Not competitive (low energy prices),0.22,407454,0.104,0.052,4.5
+state,OK,-0.04,0.13,916.37,-0.43,-0.05,Not competitive (low energy prices),0.22,512752,0.089,0.045,5.6
+state,OR,-0.04,0.15,910.95,-0.43,-0.05,Not competitive (low energy prices),0.22,448658,0.102,0.051,4.9
+state,PA,-0.04,0.18,879.65,-0.45,-0.06,Not competitive (low energy prices),0.22,393720,0.114,0.057,4.3
+state,RI,0.04,0.16,2429.91,0.52,0.04,"Competitive, lots of sunlight",0.22,430345,0.200,0.100,4.7
+state,SC,-0.04,0.14,973.09,-0.39,-0.05,Not competitive (low energy prices),0.22,480705,0.098,0.049,5.3
+state,SD,-0.03,0.15,1048.61,-0.34,-0.04,Not competitive (low energy prices),0.22,466970,0.105,0.053,5.1
+state,TN,-0.02,0.15,1156.46,-0.28,-0.04,Not competitive (low energy prices),0.22,448658,0.116,0.058,4.9
+state,TX,-0.04,0.13,847.74,-0.47,-0.05,Not competitive (low energy prices),0.22,540221,0.081,0.041,5.9
+state,UT,-0.03,0.13,1108.67,-0.31,-0.03,Not competitive (low energy prices),0.22,540221,0.094,0.047,5.9
+state,VT,0.00,0.18,1662.53,0.04,-0.01,Not competitive (low energy prices),0.22,375408,0.175,0.087,4.1
+state,VA,-0.04,0.15,835.26,-0.48,-0.05,Not competitive (low energy prices),0.22,462392,0.094,0.047,5.1
+state,WA,-0.04,0.17,850.61,-0.47,-0.06,Not competitive (low energy prices),0.22,412033,0.107,0.053,4.5
+state,WV,-0.05,0.17,722.76,-0.55,-0.07,Not competitive (low energy prices),0.22,402876,0.101,0.050,4.4
+state,WI,-0.03,0.17,1063.55,-0.34,-0.05,Not competitive (low energy prices),0.22,412033,0.121,0.060,4.5
+state,WY,-0.04,0.14,928.24,-0.42,-0.05,Not competitive (low energy prices),0.22,503595,0.091,0.046,5.5
+state,DC,0.03,0.16,2272.98,0.42,0.03,"Competitive, lots of sunlight",0.22,439501,0.186,0.093,4.8
+province,AB,0.01,0.17,1797.93,0.12,0.00,"Competitive, lots of sunlight",0.22,412033,0.168,0.084,4.5
+province,BC,-0.11,0.18,242.61,-0.85,-0.11,Not competitive (low energy prices),0.22,375408,0.074,0.037,4.1
+province,MB,-0.13,0.18,175.25,-0.89,-0.11,Not competitive (low energy prices),0.22,393720,0.066,0.033,4.3
+province,NB,-0.06,0.18,626.11,-0.61,-0.08,Not competitive (low energy prices),0.22,379986,0.100,0.050,4.2
+province,NL,-0.08,0.19,486.59,-0.70,-0.10,Not competitive (low energy prices),0.22,357095,0.096,0.048,3.9
+province,NS,-0.04,0.18,876.63,-0.45,-0.06,Not competitive (low energy prices),0.22,375408,0.119,0.060,4.1
+province,NT,0.04,0.20,2594.83,0.62,0.06,"Competitive, lots of sunlight",0.22,338782,0.267,0.134,3.7
+province,NU,0.03,0.19,2361.50,0.48,0.04,"Competitive, lots of sunlight",0.22,366251,0.230,0.115,4.0
+province,ON,-0.07,0.18,543.64,-0.66,-0.09,Not competitive (low energy prices),0.22,389142,0.092,0.046,4.3
+province,PE,-0.05,0.19,808.24,-0.49,-0.07,Not competitive (low energy prices),0.22,357095,0.120,0.060,3.9
+province,QC,0.00,0.19,-90.21,-1.06,-0.14,Not competitive (low energy prices),0.22,370829,0.051,0.026,4.1
+province,SK,-0.02,0.16,1239.17,-0.23,-0.03,Not competitive (low energy prices),0.22,421189,0.129,0.065,4.6
+province,YT,-0.09,0.22,402.74,-0.75,-0.12,Not competitive (low energy prices),0.22,320470,0.100,0.050,3.5
